@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookLoop - Exchange Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a class="brand" href="#home">📚 BookLoop</a>
+    <div class="nav-links">
+      <a href="#home">Home</a><a href="#explore">Explore</a>
+      <a href="#add">Add Book</a><a href="#collection">My Collection</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="tagline">READ • SHARE • REPEAT</p>
+      <h1>One Book Can<br>Start a New Journey.</h1>
+      <p>Discover books, share knowledge and exchange your favourite reads with others.</p>
+      <a href="#explore" class="main-btn">Explore Books</a>
+    </div>
+  </section>
+
+  <section id="explore" class="section">
+    <h2>Explore Books</h2>
+    <p class="section-intro">Search the Open Library catalogue by title or author.</p>
+    <form id="searchForm" class="search-box">
+      <input id="searchInput" type="search" placeholder="Search book or author..." aria-label="Search books">
+      <button type="submit">Search</button>
+    </form>
+    <p id="status" class="status" role="status">Try searching for “Harry Potter” or “Pride and Prejudice”.</p>
+    <div id="bookContainer" class="book-grid"></div>
+  </section>
+
+  <section id="add" class="section add-section">
+    <h2>Add Your Book</h2>
+    <p class="section-intro">List a book that you would like to share or exchange.</p>
+    <form id="bookForm" class="book-form">
+      <label>Book title<input id="bookTitle" type="text" placeholder="Enter book title" required maxlength="100"></label>
+      <label>Author name<input id="bookAuthor" type="text" placeholder="Enter author name" required maxlength="100"></label>
+      <label>Book condition
+        <select id="bookCondition" required>
+          <option value="">Select condition</option><option>New</option><option>Good</option><option>Used</option>
+        </select>
+      </label>
+      <label>Your display name<input id="bookOwner" type="text" placeholder="Enter your name" required maxlength="60"></label>
+      <button type="submit">Add Book to Collection</button>
+    </form>
+  </section>
+
+  <section id="collection" class="section">
+    <h2>My Collection</h2>
+    <p class="section-intro">Your listings are saved in this browser.</p>
+    <div id="myBooks" class="book-grid"></div>
+  </section>
+</main>
+
+<footer>
+  <h2>📚 BookLoop</h2>
+  <p>Exchange Books, Share Knowledge.</p>
+  <p class="small">College open-elective activity project · © 2026 BookLoop</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
